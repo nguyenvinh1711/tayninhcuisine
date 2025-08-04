@@ -24,7 +24,7 @@ export default function Home() {
                 </div>
 
 
-                <Link href="/home" className="flex items-center gap-2 mt-2 text-2xl">
+                <Link href="/login" className="flex items-center gap-2 mt-2 text-2xl">
                     <HomeIcon /> Home
                 </Link>
 
