@@ -1,0 +1,34 @@
+// import type { NextConfig } from "next";
+
+import { withSentryConfig } from "@sentry/nextjs";
+
+const nextConfig = {
+    turbopack: {}
+    // experimental: {
+    //     instrumentationHook: true,
+    // },
+    // Your existing Next.js configuration
+};
+
+// Make sure adding Sentry options is the last code to run before exporting
+export default withSentryConfig(nextConfig, {
+    org: "vinhsmile", // todo: change after testing
+    project: "tay-ninh-cuisine",
+
+
+    authToken: process.env.SENTRY_AUTH_TOKEN,
+
+    // Only print logs for uploading source maps in CI
+    // Set to `true` to suppress logs
+    silent: !process.env.CI,
+
+    // Automatically tree-shake Sentry logger statements to reduce bundle size
+    disableLogger: true,
+
+    hideSourcemaps: true,
+
+    disableLogger: true,
+});
+
+
+// export default nextConfig;

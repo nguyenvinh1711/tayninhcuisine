@@ -1,0 +1,1 @@
+ALTER TABLE "customers" ALTER COLUMN "state" DROP NOT NULL;
